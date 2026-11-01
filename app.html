@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meu espaço — SafeMind</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body class="app-body">
+  <header class="app-header">
+    <a class="brand" href="index.html"><span class="brand-mark">♡</span><span><b>SafeMind</b><small data-i18n="tagline">Cuide da sua mente. Viva melhor.</small></span></a>
+    <div class="header-actions"><select id="languageSelect" aria-label="Idioma"><option value="pt">🇧🇷 PT</option><option value="en">🇺🇸 EN</option><option value="es">🇪🇸 ES</option><option value="fr">🇫🇷 FR</option></select><button class="btn btn-small btn-glass" id="logoutBtn" data-i18n="logout">Sair</button></div>
+  </header>
+
+  <main class="dashboard section-wrap">
+    <aside class="side-panel">
+      <div class="profile-mini"><div class="profile-avatar" id="avatarInitial">S</div><div><b id="profileName">Pessoa</b><small data-i18n="mySpace">Meu espaço</small></div></div>
+      <nav class="side-nav">
+        <a class="side-link active" href="#overview">⌂ <span data-i18n="overview">Visão geral</span></a>
+        <a class="side-link" href="#checkin">☺ <span data-i18n="checkin">Check-in emocional</span></a>
+        <a class="side-link" href="#breathing">◎ <span data-i18n="breathing">Respiração</span></a>
+        <a class="side-link" href="#habits">♡ <span data-i18n="selfcare">Autocuidado</span></a>
+        <a class="side-link" href="#journal">✎ <span data-i18n="journal">Meu diário</span></a>
+        <a class="side-link" href="#progress">✧ <span data-i18n="progress">Meu progresso</span></a>
+      </nav>
+      <div class="side-quote"><span>“</span><p data-i18n="sideQuote">Respeite seu tempo. Cada passo conta.</p></div>
+      <a class="back-link" href="index.html">← <span data-i18n="backHome">Voltar ao início</span></a>
+    </aside>
+
+    <div class="dashboard-main" id="overview">
+      <div class="dashboard-welcome"><div><span class="eyebrow" data-i18n="personalSpace">SEU ESPAÇO PESSOAL</span><h1><span data-i18n="hello">Olá</span>, <em id="welcomeName">Pessoa</em>! ✨</h1><p data-i18n="welcomeText">Que tal reservar alguns minutos para cuidar de você?</p></div><div class="date-chip" id="todayDate"></div></div>
+      <section class="daily-banner"><div><span data-i18n="dailyInvitation">UM CONVITE PARA HOJE</span><h2 data-i18n="dailyTitle">Você não precisa fazer tudo. Só precisa começar.</h2><p data-i18n="dailyText">Escolha um pequeno cuidado possível para este momento.</p><a href="#checkin" class="banner-link" data-i18n="startCheckin">Fazer meu check-in →</a></div><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500&q=85" alt="Paisagem tranquila"></section>
+
+      <section class="dashboard-section" id="checkin">
+        <div class="section-title"><div><span class="eyebrow" data-i18n="todayFeelings">SEUS SENTIMENTOS</span><h2 data-i18n="howToday">Como você está hoje?</h2></div><span class="soft-tag" data-i18n="noJudgment">Sem julgamentos</span></div>
+        <div class="mood-grid" id="moodGrid">
+          <button class="mood-button" data-mood="great"><span>😄</span><b data-i18n="moodGreat">Muito bem</b></button>
+          <button class="mood-button" data-mood="good"><span>🙂</span><b data-i18n="moodGood">Bem</b></button>
+          <button class="mood-button" data-mood="okay"><span>😐</span><b data-i18n="moodOkay">Mais ou menos</b></button>
+          <button class="mood-button" data-mood="sad"><span>😔</span><b data-i18n="moodSad">Triste</b></button>
+          <button class="mood-button" data-mood="anxious"><span>😟</span><b data-i18n="moodAnxious">Ansioso(a)</b></button>
+        </div>
+        <p class="inline-message" id="moodMessage" role="status"></p>
+      </section>
+
+      <section class="dashboard-section" id="breathing">
+        <div class="section-title"><div><span class="eyebrow" data-i18n="pauseTime">HORA DE PAUSAR</span><h2 data-i18n="breatheTitle">Vamos respirar juntos?</h2></div></div>
+        <div class="breathing-card"><div class="breathing-copy"><h3 data-i18n="breathingSubtitle">Um minuto de tranquilidade</h3><p data-i18n="breathingText">Acompanhe o círculo: inspire quando ele crescer e expire quando diminuir. Pare se sentir desconforto.</p><button class="btn btn-primary" id="breathingStart" data-i18n="startBreathing">Começar exercício</button></div><div class="breath-animation"><div class="breath-circle" id="breathCircle"><span id="breathLabel" data-i18n="ready">Pronto?</span></div></div></div>
+      </section>
+
+      <section class="dashboard-section" id="habits">
+        <div class="section-title"><div><span class="eyebrow" data-i18n="smallSteps">PEQUENOS PASSOS</span><h2 data-i18n="careToday">Meu autocuidado de hoje</h2></div><span class="soft-tag" id="habitCount">0/4</span></div>
+        <div class="habit-list" id="habitList">
+          <label class="habit-item"><input type="checkbox" value="water"><span class="habit-emoji">💧</span><span data-i18n="habitWater">Beber água</span></label>
+          <label class="habit-item"><input type="checkbox" value="walk"><span class="habit-emoji">🌿</span><span data-i18n="habitWalk">Fazer uma pausa ou caminhar</span></label>
+          <label class="habit-item"><input type="checkbox" value="rest"><span class="habit-emoji">🌙</span><span data-i18n="habitRest">Respeitar meu momento de descanso</span></label>
+          <label class="habit-item"><input type="checkbox" value="connect"><span class="habit-emoji">💜</span><span data-i18n="habitConnect">Conversar com alguém querido</span></label>
+        </div>
+      </section>
+
+      <section class="dashboard-section" id="journal">
+        <div class="section-title"><div><span class="eyebrow" data-i18n="writeIt">COLOQUE EM PALAVRAS</span><h2 data-i18n="journalTitle">Meu diário</h2></div></div>
+        <div class="journal-card"><label for="journalText" data-i18n="journalPrompt">O que você gostaria de registrar hoje?</label><textarea id="journalText" rows="4" maxlength="1500" data-i18n-placeholder="journalPlaceholder" placeholder="Escreva livremente. Este espaço é seu..."></textarea><div class="journal-actions"><small data-i18n="privateNote">Seu registro fica neste navegador.</small><button class="btn btn-primary" id="saveJournal" data-i18n="saveEntry">Salvar registro</button></div><p id="journalMessage" class="inline-message" role="status"></p></div>
+      </section>
+
+      <section class="dashboard-section" id="progress">
+        <div class="section-title"><div><span class="eyebrow" data-i18n="yourJourney">SUA JORNADA</span><h2 data-i18n="progressTitle">Cada passo conta</h2></div></div>
+        <div class="progress-grid"><div class="progress-card"><span>✦</span><b id="pointsValue">0</b><small data-i18n="points">Pontos de cuidado</small></div><div class="progress-card"><span>♡</span><b id="checkinValue">0</b><small data-i18n="checkins">Check-ins registrados</small></div><div class="progress-card"><span>✓</span><b id="habitValue">0</b><small data-i18n="habitsDone">Hábitos concluídos hoje</small></div></div>
+        <div class="achievement-card"><span class="achievement-icon">🏅</span><div><b data-i18n="firstStep">Sua jornada começou!</b><p data-i18n="achievementText">Reconheça cada pequena atitude de cuidado.</p></div></div>
+      </section>
+      <p class="app-disclaimer" data-i18n="appDisclaimer">Este espaço é educativo e não substitui apoio psicológico ou médico. Se precisar, procure uma pessoa de confiança ou um profissional.</p>
+    </div>
+  </main>
+  <script src="js/i18n.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

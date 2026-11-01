@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SafeMind: um espaço acolhedor para cuidar do bem-estar emocional.">
+  <title>SafeMind — Sua mente importa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <span class="orb orb-a"></span><span class="orb orb-b"></span><span class="orb orb-c"></span>
+    <div id="particles"></div>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#inicio"><span class="brand-mark">♡</span><span><b>SafeMind</b><small data-i18n="tagline">Cuide da sua mente. Viva melhor.</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#inicio" data-i18n="navHome">Início</a>
+      <a href="#sobre" data-i18n="navAbout">Sobre</a>
+      <a href="#recursos" data-i18n="navFeatures">Recursos</a>
+      <a href="#conteudos" data-i18n="navContent">Conteúdos</a>
+      <a href="#ajuda" data-i18n="navHelp">Ajuda</a>
+    </nav>
+    <div class="header-actions">
+      <select id="languageSelect" aria-label="Selecionar idioma">
+        <option value="pt">🇧🇷 Português</option>
+        <option value="en">🇺🇸 English</option>
+        <option value="es">🇪🇸 Español</option>
+        <option value="fr">🇫🇷 Français</option>
+      </select>
+      <button class="btn btn-small btn-primary" id="openAuth" data-i18n="login">Entrar</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="inicio">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="pulse-dot"></span><span data-i18n="heroEyebrow">UM ESPAÇO PARA VOCÊ</span></span>
+        <h1 data-i18n="heroTitle">Sua mente importa. <em>Você também!</em></h1>
+        <p class="hero-description" data-i18n="heroText">Uma jornada de acolhimento, autoconhecimento e pequenos hábitos para cuidar do seu bem-estar emocional, no seu próprio ritmo.</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary btn-large" id="heroRegister" data-i18n="startNow">Começar agora <span>→</span></button>
+          <a class="btn btn-glass btn-large" href="#sobre" data-i18n="discover">Conheça o SafeMind</a>
+        </div>
+        <div class="hero-proof"><div class="avatar-stack"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=90" alt=""><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=90" alt=""><img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=90" alt=""></div><span data-i18n="heroProof">Um espaço gentil, sem julgamentos.</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-photo"><img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1200&q=85" alt="Grupo de amigos sorrindo juntos"></div>
+        <div class="float-card float-top"><span>✦</span><div><b data-i18n="floatOne">Seu momento importa</b><small data-i18n="floatOneSub">Um passo de cada vez</small></div></div>
+        <div class="float-card float-bottom"><span>♡</span><div><b data-i18n="floatTwo">Você merece cuidado</b><small data-i18n="floatTwoSub">Hoje e todos os dias</small></div></div>
+        <div class="photo-glow"></div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div><b>♡</b><span data-i18n="trustOne">Acolhimento</span></div><div><b>✦</b><span data-i18n="trustTwo">Autoconhecimento</span></div><div><b>◎</b><span data-i18n="trustThree">Hábitos saudáveis</span></div><div><b>⌁</b><span data-i18n="trustFour">No seu ritmo</span></div>
+    </section>
+
+    <section class="section-wrap about-section" id="sobre">
+      <div class="section-heading"><span class="eyebrow" data-i18n="aboutEyebrow">SOBRE O SAFEMIND</span><h2 data-i18n="aboutTitle">Um lugar para respirar, <em>se conhecer e florescer.</em></h2><p data-i18n="aboutText">Acreditamos que cuidar de si não precisa ser complicado. O SafeMind reúne ferramentas simples para ajudar você a prestar atenção nas emoções e construir uma rotina mais gentil.</p></div>
+      <div class="about-grid">
+        <div class="about-photo photo-tall"><img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=900&q=85" alt="Amigos aproveitando um momento juntos" loading="lazy"><span data-i18n="photoCaption">Conexões que fazem bem</span></div>
+        <div class="about-note"><span class="note-icon">✿</span><h3 data-i18n="aboutCardTitle">Não existe uma única maneira de florescer.</h3><p data-i18n="aboutCardText">Cada pessoa tem seu tempo, sua história e seus desafios. Aqui, cada pequeno passo merece ser reconhecido.</p><a href="#recursos" class="text-link" data-i18n="seeResources">Explore os recursos →</a></div>
+        <div class="about-photo"><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=85" alt="Jovem sorrindo em ambiente natural" loading="lazy"></div>
+      </div>
+    </section>
+
+    <section class="features-section" id="recursos">
+      <div class="section-wrap">
+        <div class="section-heading"><span class="eyebrow" data-i18n="featuresEyebrow">FERRAMENTAS PARA O DIA A DIA</span><h2 data-i18n="featuresTitle">Seu bem-estar, <em>um cuidado de cada vez.</em></h2><p data-i18n="featuresText">Experimente atividades simples e descubra o que funciona melhor para você.</p></div>
+        <div class="feature-grid">
+          <article class="feature-card feature-mint"><div class="feature-icon">☻</div><span class="card-kicker" data-i18n="featureLabel1">AUTOCONHECIMENTO</span><h3 data-i18n="feature1">Check-in emocional</h3><p data-i18n="feature1Text">Dê nome ao que está sentindo e acompanhe seus registros.</p><button class="text-link feature-action" data-feature="checkin" data-i18n="tryIt">Experimentar →</button></article>
+          <article class="feature-card feature-lilac"><div class="feature-icon">◎</div><span class="card-kicker" data-i18n="featureLabel2">PAUSA CONSCIENTE</span><h3 data-i18n="feature2">Respiração guiada</h3><p data-i18n="feature2Text">Faça uma pausa e acompanhe um exercício de respiração.</p><button class="text-link feature-action" data-feature="breathing" data-i18n="tryIt">Experimentar →</button></article>
+          <article class="feature-card feature-blue"><div class="feature-icon">♡</div><span class="card-kicker" data-i18n="featureLabel3">ROTINA GENTIL</span><h3 data-i18n="feature3">Autocuidado</h3><p data-i18n="feature3Text">Transforme pequenas atitudes em hábitos positivos.</p><button class="text-link feature-action" data-feature="habits" data-i18n="tryIt">Experimentar →</button></article>
+          <article class="feature-card feature-peach"><div class="feature-icon">✧</div><span class="card-kicker" data-i18n="featureLabel4">CELEBRE O CAMINHO</span><h3 data-i18n="feature4">Conquistas</h3><p data-i18n="feature4Text">Valorize sua constância e cada pequena vitória.</p><button class="text-link feature-action" data-feature="progress" data-i18n="tryIt">Experimentar →</button></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap people-section">
+      <div class="people-copy"><span class="eyebrow" data-i18n="peopleEyebrow">PESSOAS REAIS, HISTÓRIAS ÚNICAS</span><h2 data-i18n="peopleTitle">Você não precisa dar conta de tudo <em>sozinho.</em></h2><p data-i18n="peopleText">Conversar, descansar, pedir ajuda e respeitar seus limites também são formas de coragem. Faça do cuidado consigo uma parte possível da sua rotina.</p><a href="#ajuda" class="btn btn-primary" data-i18n="findSupport">Encontre apoio</a></div>
+      <div class="people-gallery">
+        <img class="gallery-one" src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=700&q=85" alt="Colegas conversando" loading="lazy">
+        <img class="gallery-two" src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=600&q=85" alt="Jovem sorrindo" loading="lazy">
+        <img class="gallery-three" src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=700&q=85" alt="Amigos reunidos" loading="lazy">
+      </div>
+    </section>
+
+    <section class="content-section" id="conteudos">
+      <div class="section-wrap">
+        <div class="section-heading"><span class="eyebrow" data-i18n="contentEyebrow">INFORMAÇÃO TAMBÉM É CUIDADO</span><h2 data-i18n="contentTitle">Conhecimento para <em>se cuidar melhor.</em></h2><p data-i18n="contentText">Conteúdos introdutórios para refletir e aprender no seu tempo.</p></div>
+        <div class="content-grid">
+          <article class="content-card"><img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=700&q=85" alt="Paisagem tranquila" loading="lazy"><div><span data-i18n="topicMind">BEM-ESTAR</span><h3 data-i18n="topic1">Como criar momentos de pausa durante o dia</h3><p data-i18n="topic1Text">Pequenas pausas podem ajudar você a perceber suas necessidades.</p></div></article>
+          <article class="content-card"><img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=700&q=85" alt="Pessoa relaxando ao ar livre" loading="lazy"><div><span data-i18n="topicHabits">HÁBITOS</span><h3 data-i18n="topic2">Autocuidado sem cobranças</h3><p data-i18n="topic2Text">Ideias simples para construir uma rotina mais acolhedora.</p></div></article>
+          <article class="content-card"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=700&q=85" alt="Montanhas e natureza" loading="lazy"><div><span data-i18n="topicCalm">PAUSA</span><h3 data-i18n="topic3">Respirar e voltar ao momento presente</h3><p data-i18n="topic3Text">Conheça uma prática breve de atenção à respiração.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-section"><div class="quote-mark">“</div><blockquote data-i18n="quote">Você não precisa estar bem o tempo todo para merecer cuidado.</blockquote><p data-i18n="quoteBy">Uma mensagem SafeMind</p></section>
+
+    <section class="help-section" id="ajuda"><div class="help-inner"><div><span class="eyebrow" data-i18n="helpEyebrow">VOCÊ MERECE APOIO</span><h2 data-i18n="helpTitle">Pedir ajuda também é <em>um passo de coragem.</em></h2><p data-i18n="helpText">Se estiver passando por um momento difícil, converse com alguém de confiança e procure apoio profissional. Você não precisa enfrentar tudo sozinho.</p></div><div class="help-box"><b>💜 <span data-i18n="helpBoxTitle">Precisa conversar?</span></b><p data-i18n="helpBoxText">No Brasil, o CVV oferece apoio emocional gratuito pelo telefone 188, 24 horas por dia.</p><a href="https://cvv.org.br/" target="_blank" rel="noopener" data-i18n="helpLink">Conheça o CVV →</a></div></div><p class="disclaimer" data-i18n="disclaimer">O SafeMind é uma plataforma educativa de apoio ao bem-estar. Não realiza diagnósticos e não substitui atendimento psicológico, médico ou serviços de emergência.</p></section>
+
+    <section class="final-cta section-wrap"><div><span class="eyebrow" data-i18n="ctaEyebrow">SEU MOMENTO COMEÇA AQUI</span><h2 data-i18n="ctaTitle">Que tal dar um pequeno passo por você hoje?</h2><p data-i18n="ctaText">Crie seu espaço pessoal e comece a registrar sua jornada.</p></div><button class="btn btn-primary btn-large" id="bottomRegister" data-i18n="createAccount">Criar minha conta →</button></section>
+  </main>
+
+  <footer class="footer"><a class="brand footer-brand" href="#inicio"><span class="brand-mark">♡</span><span><b>SafeMind</b><small data-i18n="tagline">Cuide da sua mente. Viva melhor.</small></span></a><p data-i18n="footerText">Um espaço de cuidado, acolhimento e autoconhecimento.</p><small>© 2026 SafeMind. <span data-i18n="rights">Todos os direitos reservados.</span></small></footer>
+
+  <div class="modal-backdrop" id="authModal" aria-hidden="true">
+    <section class="auth-modal" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+      <button class="modal-close" id="closeAuth" aria-label="Fechar">×</button>
+      <div class="auth-visual"><img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=900&q=85" alt="Pessoa sorrindo"><div><span>♡ SafeMind</span><p data-i18n="authVisualText">Seu espaço, seu tempo, seu cuidado.</p></div></div>
+      <div class="auth-form-wrap">
+        <span class="eyebrow">SAFEMIND</span><h2 id="authTitle" data-i18n="welcomeBack">Que bom ter você aqui!</h2><p class="auth-intro" id="authIntro" data-i18n="loginIntro">Entre no seu espaço pessoal.</p>
+        <div class="auth-tabs"><button class="auth-tab selected" id="loginTab" data-i18n="login">Entrar</button><button class="auth-tab" id="registerTab" data-i18n="register">Criar conta</button></div>
+        <form id="authForm">
+          <label id="nameLabel" class="hidden"><span data-i18n="yourName">Seu nome</span><input id="nameInput" type="text" autocomplete="name" placeholder="Como podemos chamar você?"></label>
+          <label><span data-i18n="email">E-mail</span><input id="emailInput" type="email" required autocomplete="email" placeholder="voce@exemplo.com"></label>
+          <label><span data-i18n="password">Senha demonstrativa</span><input id="passwordInput" type="password" required minlength="4" autocomplete="current-password" placeholder="Mínimo de 4 caracteres"></label>
+          <button class="btn btn-primary auth-submit" id="authSubmit" type="submit" data-i18n="login">Entrar</button>
+          <p class="form-message" id="formMessage" role="status"></p>
+        </form>
+        <small class="demo-warning" data-i18n="demoWarning">Demonstração local: não use sua senha verdadeira. Os dados ficam somente neste navegador.</small>
+      </div>
+    </section>
+  </div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
