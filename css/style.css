@@ -210,3 +210,14 @@ a{text-decoration:none;color:inherit}button,input,textarea,select{font:inherit}b
     padding: 18px;
   }
 }
+/* Consulta de CEP na página inicial */
+.home-cep{margin-top:28px;padding:20px;background:#ffffffd9;border:1px solid var(--line);border-radius:18px;box-shadow:0 12px 35px #21183d12;max-width:520px}
+.home-cep-heading h3{font:700 19px Outfit;margin:8px 0}
+.home-cep-heading p{font-size:12px;color:var(--muted);line-height:1.6}
+.home-cep-search{display:flex;gap:9px;margin-top:14px}
+.home-cep-search input{min-width:0;flex:1;padding:12px;border:1px solid var(--line);border-radius:10px;font:inherit}
+.home-cep-search button{white-space:nowrap}
+.home-cep-message{font-size:12px;margin-top:10px;color:var(--purple)}
+.home-cep-result{margin-top:12px;padding:13px;background:#f5f2fa;border-radius:11px;font-size:12px;line-height:1.8;overflow-wrap:anywhere}
+.home-cep-result p{margin:2px 0}
+@media(max-width:500px){.home-cep-search{flex-direction:column}.home-cep-search button{width:100%}}
