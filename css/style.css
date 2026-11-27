@@ -42,3 +42,171 @@ a{text-decoration:none;color:inherit}button,input,textarea,select{font:inherit}b
 @media(max-width:800px){.site-header{height:auto;min-height:76px;flex-wrap:wrap}.menu-toggle{display:block;margin-left:auto}.header-actions{order:3;width:100%;justify-content:flex-end}.main-nav{display:none;order:4;width:100%;flex-direction:column;align-items:flex-start;padding:10px 0}.main-nav.open{display:flex}.main-nav a{font-size:13px;padding:5px}.hero{grid-template-columns:1fr;padding-top:55px}.hero-visual{height:380px}.about-grid{grid-template-columns:1fr 1fr}.about-note{grid-column:span 2;grid-row:2}.people-section{grid-template-columns:1fr;gap:30px}.people-gallery{max-width:600px;width:100%;margin:auto}.help-inner{grid-template-columns:1fr}.final-cta{align-items:flex-start;flex-direction:column}.auth-modal{grid-template-columns:1fr;max-width:470px;max-height:90vh;overflow:auto}.auth-visual{display:none}.auth-form-wrap{padding:55px 28px 28px}}
 @media(max-width:550px){.section-wrap{width:90%}.hero h1{font-size:46px}.hero-visual{height:290px}.float-top{left:-5px}.float-bottom{right:-5px}.trust-strip{gap:17px;justify-content:flex-start}.trust-strip div{width:43%}.about-grid,.feature-grid,.content-grid{grid-template-columns:1fr}.about-note{grid-column:auto;grid-row:auto}.about-photo,.photo-tall{height:250px}.people-gallery{height:310px}.content-card img{height:160px}.final-cta h2{font-size:27px}.final-cta .btn{width:100%}.header-actions{justify-content:space-between}.header-actions select{max-width:155px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+
+
+
+/* SAFEMIND-COMPLEMENTO-CONTATO */
+.contact-section {
+  padding-top: 70px;
+  padding-bottom: 70px;
+}
+
+.safemind-contact-form,
+.safemind-cep-form {
+  width: min(100%, 650px);
+  margin: 30px auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.safemind-contact-form label,
+.safemind-cep-form label {
+  font-weight: 600;
+}
+
+.safemind-contact-form input,
+.safemind-contact-form textarea,
+.safemind-cep-form input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid rgba(120, 130, 150, .3);
+  border-radius: 12px;
+  font: inherit;
+  background: rgba(255, 255, 255, .8);
+  color: #263342;
+}
+
+.safemind-contact-form textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+.safemind-contact-form input:focus,
+.safemind-contact-form textarea:focus,
+.safemind-cep-form input:focus {
+  outline: 2px solid #82b8a8;
+  outline-offset: 2px;
+}
+
+.safemind-contact-form button,
+.safemind-cep-form button {
+  align-self: flex-start;
+}
+
+.contact-privacy {
+  width: min(100%, 650px);
+  margin: 16px auto;
+  font-size: .85rem;
+  opacity: .8;
+}
+
+#cepMessage,
+#cepResult {
+  overflow-wrap: anywhere;
+}
+
+#cepResult p {
+  margin: 8px 0;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: rgba(130, 184, 168, .12);
+}
+
+@media (max-width: 600px) {
+  .contact-section {
+    padding-top: 45px;
+    padding-bottom: 45px;
+  }
+
+  .safemind-contact-form button,
+  .safemind-cep-form button {
+    width: 100%;
+  }
+}
+/* FIM SAFEMIND-COMPLEMENTO-CONTATO */
+
+/* SAFEMIND - LOCALIZADOR DE SERVICOS */
+.safemind-cep-form {
+  max-width: 720px;
+  margin: 35px auto;
+  padding: 28px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.85);
+  box-shadow: 0 12px 35px rgba(30, 60, 50, 0.08);
+}
+
+.safemind-cep-form label {
+  display: block;
+  margin: 15px 0 8px;
+  font-weight: 700;
+}
+
+.safemind-cep-form input,
+#serviceType {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #cbd8d2;
+  border-radius: 12px;
+  background: #fff;
+  font: inherit;
+}
+
+.safemind-cep-form > button {
+  margin-top: 14px;
+}
+
+.service-address,
+.service-search,
+.service-results {
+  margin-top: 22px;
+}
+
+.service-address,
+.service-search {
+  padding: 18px;
+  border-radius: 14px;
+  background: rgba(220, 240, 231, 0.45);
+}
+
+.service-card {
+  margin-top: 14px;
+  padding: 20px;
+  border: 1px solid #dce8e2;
+  border-radius: 16px;
+  background: #fff;
+}
+
+.service-card h4 {
+  margin: 0 0 10px;
+  font-size: 18px;
+}
+
+.service-card p {
+  margin: 8px 0;
+  line-height: 1.5;
+}
+
+.service-card a {
+  display: inline-block;
+  margin-top: 12px;
+  color: #287c68;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.service-card a:hover {
+  text-decoration: underline;
+}
+
+#serviceButton:disabled,
+#cepButton:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+@media (max-width: 520px) {
+  .safemind-cep-form {
+    padding: 18px;
+  }
+}

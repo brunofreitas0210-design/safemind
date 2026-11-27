@@ -25,6 +25,7 @@
       <a href="#recursos" data-i18n="navFeatures">Recursos</a>
       <a href="#conteudos" data-i18n="navContent">Conteúdos</a>
       <a href="#ajuda" data-i18n="navHelp">Ajuda</a>
+      <a href="#contato">Contato</a>
     </nav>
     <div class="header-actions">
       <select id="languageSelect" aria-label="Selecionar idioma">
@@ -107,6 +108,74 @@
     <section class="help-section" id="ajuda"><div class="help-inner"><div><span class="eyebrow" data-i18n="helpEyebrow">VOCÊ MERECE APOIO</span><h2 data-i18n="helpTitle">Pedir ajuda também é <em>um passo de coragem.</em></h2><p data-i18n="helpText">Se estiver passando por um momento difícil, converse com alguém de confiança e procure apoio profissional. Você não precisa enfrentar tudo sozinho.</p></div><div class="help-box"><b>💜 <span data-i18n="helpBoxTitle">Precisa conversar?</span></b><p data-i18n="helpBoxText">No Brasil, o CVV oferece apoio emocional gratuito pelo telefone 188, 24 horas por dia.</p><a href="https://cvv.org.br/" target="_blank" rel="noopener" data-i18n="helpLink">Conheça o CVV →</a></div></div><p class="disclaimer" data-i18n="disclaimer">O SafeMind é uma plataforma educativa de apoio ao bem-estar. Não realiza diagnósticos e não substitui atendimento psicológico, médico ou serviços de emergência.</p></section>
 
     <section class="final-cta section-wrap"><div><span class="eyebrow" data-i18n="ctaEyebrow">SEU MOMENTO COMEÇA AQUI</span><h2 data-i18n="ctaTitle">Que tal dar um pequeno passo por você hoje?</h2><p data-i18n="ctaText">Crie seu espaço pessoal e comece a registrar sua jornada.</p></div><button class="btn btn-primary btn-large" id="bottomRegister" data-i18n="createAccount">Criar minha conta →</button></section>
+
+    <!-- SAFEMIND-COMPLEMENTO-CONTATO-E-VIACEP -->
+    <section class="section-wrap contact-section" id="contato">
+      <div class="section-heading">
+        <span class="eyebrow">FALE CONOSCO</span>
+        <h2>Entre em contato com o <em>SafeMind.</em></h2>
+        <p>Envie dúvidas, sugestões ou mensagens gerais para nossa equipe.</p>
+      </div>
+
+      <form class="safemind-contact-form"
+            action="https://formsubmit.co/bruno.freitas210@gmail.com"
+            method="POST">
+
+        <input type="hidden" name="_subject"
+               value="Nova mensagem pelo site SafeMind">
+        <input type="hidden" name="_template" value="table">
+
+        <label for="contactName">Nome</label>
+        <input id="contactName" name="name" type="text"
+               maxlength="80" autocomplete="name" required>
+
+        <label for="contactEmail">E-mail</label>
+        <input id="contactEmail" name="email" type="email"
+               maxlength="120" autocomplete="email" required>
+
+        <label for="contactMessage">Mensagem</label>
+        <textarea id="contactMessage" name="message"
+                  maxlength="1000" rows="5" required></textarea>
+
+        <button class="btn btn-primary" type="submit">
+          Enviar mensagem
+        </button>
+      </form>
+
+      <p class="contact-privacy">
+        Não envie senhas, diagnósticos ou informações pessoais sensíveis.
+      </p>
+    </section>
+
+    <section class="section-wrap contact-section" id="consulta-cep">
+      <div class="section-heading">
+        <span class="eyebrow">APOIO PERTO DE VOCÊ</span>
+        <h2>Encontre atendimento <em>na sua região.</em></h2>
+        <p>Localize hospitais, psicólogos, UBS e serviços de saúde mental a partir do seu CEP.</p>
+      </div>
+
+      <div class="safemind-cep-form">
+        <label for="cepInput">Digite seu CEP</label>
+        <input id="cepInput" type="text"
+               inputmode="numeric" maxlength="9"
+               autocomplete="postal-code"
+               placeholder="01001-000">
+
+        <button class="btn btn-primary" id="cepButton" type="button">
+          Buscar endereço
+        </button>
+
+        <p id="cepMessage" role="status" aria-live="polite"></p>
+        <div id="cepResult" aria-live="polite"></div>
+      </div>
+
+      <p class="contact-privacy">
+        A busca utiliza dados geográficos públicos. Confira as informações
+        diretamente com o estabelecimento antes de se deslocar.
+      </p>
+    </section>
+    <!-- FIM SAFEMIND-COMPLEMENTO -->
+
   </main>
 
   <footer class="footer"><a class="brand footer-brand" href="#inicio"><span class="brand-mark">♡</span><span><b>SafeMind</b><small data-i18n="tagline">Cuide da sua mente. Viva melhor.</small></span></a><p data-i18n="footerText">Um espaço de cuidado, acolhimento e autoconhecimento.</p><small>© 2026 SafeMind. <span data-i18n="rights">Todos os direitos reservados.</span></small></footer>
@@ -132,5 +201,6 @@
 
   <script src="js/i18n.js"></script>
   <script src="js/script.js"></script>
+  <script src="js/api.js"></script>
 </body>
 </html>
