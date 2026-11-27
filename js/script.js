@@ -4,6 +4,59 @@
   let authMode="login";
   const getUsers=()=>JSON.parse(localStorage.getItem("safemind_demo_users")||"[]");
   const setUsers=(users)=>localStorage.setItem("safemind_demo_users",JSON.stringify(users));
+  // Consulta de CEP independente do login e cadastro
+  const homeCepInput = $("homeCepInput");
+  const homeCepButton = $("homeCepButton");
+
+  async function consultarCepHome(){
+    const cep = homeCepInput.value.replace(/\D/g,"");
+    const mensagem = $("homeCepMessage");
+    const resultado = $("homeCepResult");
+
+    resultado.classList.add("hidden");
+
+    if(cep.length !== 8){
+      mensagem.textContent = "Digite um CEP válido com 8 números.";
+      return;
+    }
+
+    mensagem.textContent = "Consultando endereço...";
+
+    try{
+      const resposta = await fetch(`https://viacep.com.br/ws/${cep}/json/`);
+      if(!resposta.ok) throw new Error();
+
+      const endereco = await resposta.json();
+      if(endereco.erro){
+        mensagem.textContent = "CEP não encontrado. Confira os números.";
+        return;
+      }
+
+      $("homeStreet").textContent = endereco.logradouro || "Não informado";
+      $("homeNeighborhood").textContent = endereco.bairro || "Não informado";
+      $("homeCity").textContent = endereco.localidade || "";
+      $("homeState").textContent = endereco.uf || "";
+
+      resultado.classList.remove("hidden");
+      mensagem.textContent = "Endereço encontrado com sucesso!";
+    }catch{
+      mensagem.textContent = "Não foi possível consultar. Verifique sua conexão.";
+    }
+  }
+
+  homeCepInput.addEventListener("input",e=>{
+    const numeros = e.target.value.replace(/\D/g,"").slice(0,8);
+    e.target.value = numeros.length > 5
+      ? numeros.slice(0,5) + "-" + numeros.slice(5)
+      : numeros;
+  });
+
+  homeCepButton.addEventListener("click",consultarCepHome);
+
+  homeCepInput.addEventListener("keydown",e=>{
+    if(e.key === "Enter") consultarCepHome();
+  });
+
   function openModal(mode="login"){
     authMode=mode;modal.classList.add("open");modal.setAttribute("aria-hidden","false");
     $("loginTab").classList.toggle("selected",mode==="login");

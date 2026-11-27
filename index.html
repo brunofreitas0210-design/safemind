@@ -47,6 +47,28 @@
           <button class="btn btn-primary btn-large" id="heroRegister" data-i18n="startNow">Começar agora <span>→</span></button>
           <a class="btn btn-glass btn-large" href="#sobre" data-i18n="discover">Conheça o SafeMind</a>
         </div>
+        <div class="home-cep">
+          <div class="home-cep-heading">
+            <span class="eyebrow">CONSULTA DE ENDEREÇO</span>
+            <h3>Encontre seu endereço pelo CEP</h3>
+            <p>Digite seu CEP para consultar seu endereço gratuitamente.</p>
+          </div>
+          <div class="home-cep-search">
+            <input id="homeCepInput" type="text" inputmode="numeric"
+              maxlength="9" placeholder="00000-000"
+              aria-label="Digite seu CEP">
+            <button type="button" class="btn btn-primary" id="homeCepButton">
+              Consultar CEP
+            </button>
+          </div>
+          <p id="homeCepMessage" class="home-cep-message" role="status" aria-live="polite"></p>
+          <div id="homeCepResult" class="home-cep-result hidden">
+            <p><strong>Rua:</strong> <span id="homeStreet"></span></p>
+            <p><strong>Bairro:</strong> <span id="homeNeighborhood"></span></p>
+            <p><strong>Cidade:</strong> <span id="homeCity"></span></p>
+            <p><strong>Estado:</strong> <span id="homeState"></span></p>
+          </div>
+        </div>
         <div class="hero-proof"><div class="avatar-stack"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=90" alt=""><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=90" alt=""><img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=90" alt=""></div><span data-i18n="heroProof">Um espaço gentil, sem julgamentos.</span></div>
       </div>
       <div class="hero-visual">

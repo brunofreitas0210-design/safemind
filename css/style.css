@@ -42,3 +42,16 @@ a{text-decoration:none;color:inherit}button,input,textarea,select{font:inherit}b
 @media(max-width:800px){.site-header{height:auto;min-height:76px;flex-wrap:wrap}.menu-toggle{display:block;margin-left:auto}.header-actions{order:3;width:100%;justify-content:flex-end}.main-nav{display:none;order:4;width:100%;flex-direction:column;align-items:flex-start;padding:10px 0}.main-nav.open{display:flex}.main-nav a{font-size:13px;padding:5px}.hero{grid-template-columns:1fr;padding-top:55px}.hero-visual{height:380px}.about-grid{grid-template-columns:1fr 1fr}.about-note{grid-column:span 2;grid-row:2}.people-section{grid-template-columns:1fr;gap:30px}.people-gallery{max-width:600px;width:100%;margin:auto}.help-inner{grid-template-columns:1fr}.final-cta{align-items:flex-start;flex-direction:column}.auth-modal{grid-template-columns:1fr;max-width:470px;max-height:90vh;overflow:auto}.auth-visual{display:none}.auth-form-wrap{padding:55px 28px 28px}}
 @media(max-width:550px){.section-wrap{width:90%}.hero h1{font-size:46px}.hero-visual{height:290px}.float-top{left:-5px}.float-bottom{right:-5px}.trust-strip{gap:17px;justify-content:flex-start}.trust-strip div{width:43%}.about-grid,.feature-grid,.content-grid{grid-template-columns:1fr}.about-note{grid-column:auto;grid-row:auto}.about-photo,.photo-tall{height:250px}.people-gallery{height:310px}.content-card img{height:160px}.final-cta h2{font-size:27px}.final-cta .btn{width:100%}.header-actions{justify-content:space-between}.header-actions select{max-width:155px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+
+
+/* Consulta de CEP na página inicial */
+.home-cep{margin-top:28px;padding:20px;background:#ffffffd9;border:1px solid var(--line);border-radius:18px;box-shadow:0 12px 35px #21183d12;max-width:520px}
+.home-cep-heading h3{font:700 19px Outfit;margin:8px 0}
+.home-cep-heading p{font-size:12px;color:var(--muted);line-height:1.6}
+.home-cep-search{display:flex;gap:9px;margin-top:14px}
+.home-cep-search input{min-width:0;flex:1;padding:12px;border:1px solid var(--line);border-radius:10px;font:inherit}
+.home-cep-search button{white-space:nowrap}
+.home-cep-message{font-size:12px;margin-top:10px;color:var(--purple)}
+.home-cep-result{margin-top:12px;padding:13px;background:#f5f2fa;border-radius:11px;font-size:12px;line-height:1.8;overflow-wrap:anywhere}
+.home-cep-result p{margin:2px 0}
+@media(max-width:500px){.home-cep-search{flex-direction:column}.home-cep-search button{width:100%}}
